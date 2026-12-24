@@ -10,7 +10,7 @@ while True:
         if os.path.isfile(data):
             output_file = os.path.splitext(data)[0] + "_converted.mp3"
             command = f'ffmpeg -y -i "{data}" -vn -ac 1 -b:a {BITRATE}k "{output_file}"'
-            subprocess.run(command, shell=True)
+            subprocess.run(command)
             print(f"Converted file saved as: {output_file}")
         else:
             print("Invalid file path. Please try again.")
