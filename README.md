@@ -2,7 +2,7 @@
 Fast offline audio compressor that shrinks files by up to 75% without noticeable quality loss.
 # Why I built This
 
-I made this tool so I could add more than 2 songs on my feature phone with only 17.4 MB of free internal storage because the OS took the rest. 
+I made this tool so I could add more than 8 songs on my feature phone with only 17.4 MB of free internal storage because the OS took the rest. 
 
 I built smartcompress to run locally using Python and FFmpeg by stripping cover art.
 
