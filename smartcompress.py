@@ -9,7 +9,7 @@ while True:
     else:
         if os.path.isfile(data):
             output_file = os.path.splitext(data)[0] + "_converted.mp3"
-            command = f'ffmpeg -y -i "{data}" -vn -ac 1 -b:a {BITRATE}k "{output_file}"'
+            command = ["ffmpeg", "-y", "-i", data, "-vn", "-ac", "1", "-b:a", f"{BITRATE}k", output_file]
             subprocess.run(command)
             print(f"Converted file saved as: {output_file}")
         else:
